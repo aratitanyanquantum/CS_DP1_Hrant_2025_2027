@@ -25,8 +25,6 @@ class glan{
         return false;
     }
 }
-
-
 public class homework {
     static void main(String[] args) {
 
