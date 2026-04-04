@@ -1,8 +1,8 @@
 class glan{
-    double height;
-    double radius;
-    static double pi = 3.14;
-    static int count =0;
+    private double height;
+    private double radius;
+    private static double pi = 3.14;
+    static  int count =0;
     glan(double height, double radius){
         this.height = height;
         this.radius = radius;
@@ -27,6 +27,5 @@ class glan{
 }
 public class homework {
     static void main(String[] args) {
-
     }
 }
